@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#022F27" />
+  <title>Ayaan &amp; Zara — Wedding Invitation</title>
+  <meta name="description"
+    content="With the blessings of Allah, our families warmly invite you to celebrate the Nikah and Walima of Ayaan &amp; Zara." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="portal-locked">
+
+  <!-- Reusable Crisp SVG Icons & Shapes -->
+  <svg class="svg-defs" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="gold-g" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#FFF0C6" />
+        <stop offset="48%" stop-color="#D4AF62" />
+        <stop offset="100%" stop-color="#9A7228" />
+      </linearGradient>
+
+      <linearGradient id="gold-deep" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#B08432" />
+        <stop offset="100%" stop-color="#7C5818" />
+      </linearGradient>
+
+      <!-- Crescent Moon & Star (Light for dark emerald) -->
+      <g id="icon-crescent">
+        <path d="M9,-15 A15,15 0 1,0 9,15 A12,12 0 1,1 9,-15 Z" fill="url(#gold-g)" />
+        <polygon points="8,-5 9.8,-0.5 14.5,-0.5 10.8,2.2 12.2,6.8 8,4 3.8,6.8 5.2,2.2 1.5,-0.5 6.2,-0.5"
+          fill="#FFF3CE" />
+      </g>
+
+      <!-- Crescent Moon & Star (Dark Emerald for bright skies / ivory) -->
+      <g id="icon-crescent-dark">
+        <path d="M9,-15 A15,15 0 1,0 9,15 A12,12 0 1,1 9,-15 Z" fill="#032C24" />
+        <polygon points="8,-5 9.8,-0.5 14.5,-0.5 10.8,2.2 12.2,6.8 8,4 3.8,6.8 5.2,2.2 1.5,-0.5 6.2,-0.5"
+          fill="#032C24" />
+      </g>
+
+      <!-- Gold Swirl Divider (for Emerald) -->
+      <g id="swirl-light">
+        <line x1="0" y1="10" x2="78" y2="10" stroke="url(#gold-g)" stroke-width="1.3" />
+        <path d="M82,10 C89,3 95,3 102,10 C95,17 89,17 82,10 Z" fill="none" stroke="url(#gold-g)" stroke-width="1.3" />
+        <circle cx="110" cy="10" r="2.8" fill="#F2D898" />
+        <path d="M118,10 C125,3 131,3 138,10 C131,17 125,17 118,10 Z" fill="none" stroke="url(#gold-g)"
+          stroke-width="1.3" />
+        <line x1="142" y1="10" x2="220" y2="10" stroke="url(#gold-g)" stroke-width="1.3" />
+      </g>
+
+      <!-- Rich Antique-Bronze Swirl Divider (for Ivory) -->
+      <g id="swirl-dark">
+        <line x1="0" y1="10" x2="78" y2="10" stroke="#9A7228" stroke-width="1.3" />
+        <path d="M82,10 C89,3 95,3 102,10 C95,17 89,17 82,10 Z" fill="none" stroke="#9A7228" stroke-width="1.3" />
+        <circle cx="110" cy="10" r="2.8" fill="#043A2E" />
+        <path d="M118,10 C125,3 131,3 138,10 C131,17 125,17 118,10 Z" fill="none" stroke="#9A7228" stroke-width="1.3" />
+        <line x1="142" y1="10" x2="220" y2="10" stroke="#9A7228" stroke-width="1.3" />
+      </g>
+
+      <!-- Mosque Dome Icon (for Nikah on Ivory) -->
+      <g id="icon-mosque" fill="#043A2E">
+        <rect x="-24" y="10" width="48" height="4" rx="1" />
+        <rect x="-18" y="0" width="36" height="10" />
+        <path d="M-12,0 C-12,-14 -4,-20 0,-26 C4,-20 12,-14 12,0 Z" />
+        <rect x="-23" y="-12" width="4" height="22" />
+        <path d="M-23,-12 C-23,-16 -21,-18 -21,-20 C-21,-18 -19,-16 -19,-12 Z" />
+        <rect x="19" y="-12" width="4" height="22" />
+        <path d="M19,-12 C19,-16 21,-18 21,-20 C21,-18 23,-16 23,-12 Z" />
+        <path d="M-3,10 L-3,5 C-3,3 -1.5,1 0,1 C1.5,1 3,3 3,5 L3,10 Z" fill="#F5F0E6" />
+      </g>
+
+      <!-- Royal Banquet Cloche Icon (for Walima on Emerald) -->
+      <g id="icon-cloche" fill="none" stroke="url(#gold-g)" stroke-width="2" stroke-linecap="round"
+        stroke-linejoin="round">
+        <path d="M-24,10 H24" />
+        <path d="M-20,10 C-20,-4 -11,-12 0,-12 C11,-12 20,-4 20,10" fill="rgba(242,216,152,0.18)" />
+        <circle cx="0" cy="-15" r="3" fill="#FFF0C6" />
+        <line x1="-26" y1="14" x2="26" y2="14" />
+      </g>
+
+      <!-- Mosque Dome Icon (Light Gold for Nikah on Emerald) -->
+      <g id="icon-mosque-light" fill="url(#gold-g)">
+        <rect x="-24" y="10" width="48" height="4" rx="1" />
+        <rect x="-18" y="0" width="36" height="10" />
+        <path d="M-12,0 C-12,-14 -4,-20 0,-26 C4,-20 12,-14 12,0 Z" />
+        <rect x="-23" y="-12" width="4" height="22" />
+        <path d="M-23,-12 C-23,-16 -21,-18 -21,-20 C-21,-18 -19,-16 -19,-12 Z" />
+        <rect x="19" y="-12" width="4" height="22" />
+        <path d="M19,-12 C19,-16 21,-18 21,-20 C21,-18 23,-16 23,-12 Z" />
+        <path d="M-3,10 L-3,5 C-3,3 -1.5,1 0,1 C1.5,1 3,3 3,5 L3,10 Z" fill="#064B3B" />
+      </g>
+
+      <!-- Royal Banquet Cloche Icon (Dark Emerald for Walima on Ivory) -->
+      <g id="icon-cloche-dark" fill="none" stroke="#043A2E" stroke-width="2" stroke-linecap="round"
+        stroke-linejoin="round">
+        <path d="M-24,10 H24" />
+        <path d="M-20,10 C-20,-4 -11,-12 0,-12 C11,-12 20,-4 20,10" fill="rgba(4,58,46,0.12)" />
+        <circle cx="0" cy="-15" r="3" fill="#043A2E" />
+        <line x1="-26" y1="14" x2="26" y2="14" />
+      </g>
+
+      <g id="icon-cal" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+        stroke-linejoin="round">
+        <rect x="3" y="5" width="18" height="16" rx="2" />
+        <line x1="3" y1="10" x2="21" y2="10" />
+        <line x1="8" y1="2" x2="8" y2="6" />
+        <line x1="16" y1="2" x2="16" y2="6" />
+        <rect x="7.5" y="13.5" width="2.5" height="2.5" fill="currentColor" stroke="none" />
+        <rect x="14" y="13.5" width="2.5" height="2.5" fill="currentColor" stroke="none" />
+      </g>
+
+      <g id="icon-clock" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+        stroke-linejoin="round">
+        <circle cx="12" cy="12" r="9" />
+        <polyline points="12 7 12 12 15.5 14" />
+      </g>
+
+      <g id="icon-pin" fill="currentColor">
+        <path
+          d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z" />
+      </g>
+
+      <!-- Instagram Icon -->
+      <g id="icon-insta" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+        stroke-linejoin="round">
+        <rect x="3" y="3" width="18" height="18" rx="5" />
+        <circle cx="12" cy="12" r="4" />
+        <circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none" />
+      </g>
+
+      <clipPath id="mughal-clip" clipPathUnits="objectBoundingBox">
+        <path
+          d="M0,1 L0,0.40 C0,0.29 0.06,0.22 0.15,0.19 C0.20,0.12 0.28,0.08 0.37,0.06 C0.42,0.03 0.47,0.01 0.5,0 C0.53,0.01 0.58,0.03 0.63,0.06 C0.72,0.08 0.80,0.12 0.85,0.19 C0.94,0.22 1,0.29 1,0.40 L1,1 Z" />
+      </clipPath>
+
+      <clipPath id="bracket-clip" clipPathUnits="objectBoundingBox">
+        <path
+          d="M0.5,0 C0.62,0.06 0.82,0.08 1,0.16 L1,0.84 C0.82,0.92 0.62,0.94 0.5,1 C0.38,0.94 0.18,0.92 0,0.84 L0,0.16 C0.18,0.08 0.38,0.06 0.5,0 Z" />
+      </clipPath>
+    </defs>
+  </svg>
+
+  <!-- Subtle top golden scroll progress thread -->
+  <div class="progress-thread" aria-hidden="true"><span id="progress-bar"></span></div>
+
+  <!-- Lightweight ambient petals & gold dust -->
+  <canvas id="ambient-canvas" aria-hidden="true"></canvas>
+
+
+  <!-- =========================================================================
+       01 · MOBILE-FIRST ROYAL DOORS → SMOOTH SCROLL-LOCKED ZOOM → TAJ MAHAL
+       Page scroll stays locked until zoom completes 100%!
+  ========================================================================== -->
+  <section id="hero-portal" class="hero-portal" aria-label="Royal Door Entrance">
+
+    <!-- Full-res Taj Mahal revealed seamlessly beneath (never pixelated!) -->
+    <div class="taj-layer" id="taj-layer">
+      <img src="asset/images/taj-sunset.jpg" alt="Taj Mahal at golden sunset" class="taj-bg-img" decoding="async"
+        loading="eager" />
+
+      <div class="pool-ripples" aria-hidden="true">
+        <span class="ripple r1"></span>
+        <span class="ripple r2"></span>
+        <span class="ripple r3"></span>
+      </div>
+
+      <!-- FRONT TEXT ABOVE TAJ MAHAL (NO date spoiler before flipping cards!) -->
+      <div class="taj-sky-title" id="taj-sky-title">
+        <svg class="taj-crescent" viewBox="-20 -20 40 40" aria-hidden="true">
+          <use href="#icon-crescent-dark" />
+        </svg>
+        <p class="taj-eyebrow">Together with Their Families</p>
+        <h2 class="taj-names">Ayaan <span>&amp;</span> Zara</h2>
+        <p class="taj-tagline">Cordially invite you to their Nikah</p>
+      </div>
+
+      <div class="taj-continue-cue" id="taj-continue-cue" aria-hidden="true">
+        <span>Scroll to Explore</span>
+        <svg viewBox="0 0 18 26" fill="none">
+          <path d="M9 1V23M9 23L3 17M9 23L15 17" stroke="#FFF9EC" stroke-width="1.8" stroke-linecap="round"
+            stroke-linejoin="round" />
+        </svg>
+      </div>
+    </div>
+
+    <!-- Uncut Royal Door Overlay -->
+    <div class="door-overlay" id="door-overlay">
+      <div class="doors-ambient-fill" aria-hidden="true"></div>
+
+      <div class="doors-art-frame" id="doors-art-frame">
+        <!-- Taj Mahal inside open doorway -->
+        <div class="door-inside-taj" aria-hidden="true">
+          <img src="asset/images/taj-sunset.jpg" alt="" decoding="async" loading="eager" />
+        </div>
+
+        <!-- ONLY the two inner carved doors swing open inward -->
+        <div class="inner-doors-stage" aria-hidden="true">
+          <div class="inner-door inner-door--left"></div>
+          <div class="inner-door inner-door--right"></div>
+          <div class="inner-door-seam"></div>
+        </div>
+
+        <!-- Full UNCUT starting image with ONLY scalloped doorway punched out -->
+        <svg class="doors-mask-svg" viewBox="0 0 100 177.7778" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <mask id="doorway-cutout">
+              <rect x="0" y="0" width="100" height="177.7778" fill="#ffffff" />
+              <path
+                d="M24.2,149.8 L24.2,93.5 C24.2,86.2 28.6,81.8 34.4,80.4 C37.8,76.4 44.2,74.8 50.0,71.2 C55.8,74.8 62.2,76.4 65.6,80.4 C71.4,81.8 75.8,86.2 75.8,93.5 L75.8,149.8 Z"
+                fill="#000000" />
+            </mask>
+          </defs>
+          <image href="asset/images/royal-doors.jpg" x="0" y="0" width="100" height="177.7778"
+            preserveAspectRatio="xMidYMid slice" mask="url(#doorway-cutout)" />
+        </svg>
+
+        <!-- Crescent & Couple Name centered cleanly in the dark emerald band above doors -->
+        <header class="doors-top" id="doors-top">
+          <svg class="doors-crescent" viewBox="-20 -20 40 40" aria-hidden="true">
+            <use href="#icon-crescent" />
+          </svg>
+          <h1 class="doors-title">Ayaan <span>&amp;</span> Zara</h1>
+        </header>
+
+        <!-- Tap to Open button -->
+        <button type="button" class="open-pill" id="open-doors-btn" aria-label="Tap to open invitation">
+          <span>Tap to Open</span>
+          <span class="open-pill__chev" aria-hidden="true">&rsaquo;</span>
+        </button>
+
+        <!-- Scroll to Zoom cue (appears right after doors open) -->
+        <div class="doors-scroll-cue" id="doors-scroll-cue" aria-hidden="true">
+          <span>Scroll to Zoom</span>
+          <svg viewBox="0 0 18 26" fill="none">
+            <path d="M9 1V23M9 23L3 17M9 23L15 17" stroke="#FFF3CE" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </div>
+      </div>
+
+      <div class="zoom-meter" id="zoom-meter" aria-hidden="true"><span id="zoom-meter-fill"></span></div>
+    </div>
+
+    <canvas id="door-particles" aria-hidden="true"></canvas>
+  </section>
+
+
+  <!-- =========================================================================
+       MERGED CONTINUOUS FULL-WIDTH PALACE JOURNEY (100% MOBILE-OPTIMIZED!)
+       Zero gaps, crisp matching Mughal ogee arch transitions on every seam!
+  ========================================================================== -->
+  <main id="journey" class="journey">
+
+    <!-- Symmetrical Mughal Arch Seam: Taj Mahal -> Ivory -->
+    <div class="arch-seam arch-seam--overlap" aria-hidden="true">
+      <svg viewBox="0 0 360 44" preserveAspectRatio="none">
+        <path d="M0,44 L0,30 Q110,28 148,18 Q168,8 180,0 Q192,8 212,18 Q250,28 360,30 L360,44 Z" fill="#F5F0E6" />
+        <path d="M0,30 Q110,28 148,18 Q168,8 180,0 Q192,8 212,18 Q250,28 360,30" fill="none" stroke="#C69D45"
+          stroke-width="2" vector-effect="non-scaling-stroke" />
+      </svg>
+    </div>
+
+    <!-- 02 · WRITTEN BY DESTINY (IVORY — HIGH CONTRAST DARK EMERALD INK!) -->
+    <section id="panel-date" class="band band--ivory" aria-label="Written By Destiny">
+      <div class="floral-edge floral-edge--tl" aria-hidden="true"></div>
+      <div class="floral-edge floral-edge--tr" aria-hidden="true"></div>
+
+      <div class="band-inner reveal">
+        <svg class="crest-sm" viewBox="-20 -20 40 40" aria-hidden="true">
+          <use href="#icon-crescent-dark" />
+        </svg>
+        <h2 class="title-italic title-italic--dark">Save the<br />Blessed Date</h2>
+        <svg class="swirl" viewBox="0 0 220 20" aria-hidden="true">
+          <use href="#swirl-dark" />
+        </svg>
+        <p class="subtitle-dark">With the blessings of Allah, our families warmly invite you to grace the joyous Nikah
+          of their beloved children.</p>
+
+        <!-- ALWAYS 3 CARDS IN ONE ROW EVEN ON 320px PHONES! -->
+        <div class="flip-trio">
+          <button type="button" class="flip-slot" data-label="Date" aria-pressed="false"
+            aria-label="Tap to reveal date">
+            <span class="flip-slot__label">DATE</span>
+            <span class="flip-slot__3d">
+              <span class="flip-face flip-face--front"><span class="foil-patch">Tap</span></span>
+              <span class="flip-face flip-face--back"><strong class="flip-val">18</strong></span>
+            </span>
+          </button>
+
+          <button type="button" class="flip-slot" data-label="Month" aria-pressed="false"
+            aria-label="Tap to reveal month">
+            <span class="flip-slot__label">MONTH</span>
+            <span class="flip-slot__3d">
+              <span class="flip-face flip-face--front"><span class="foil-patch">Tap</span></span>
+              <span class="flip-face flip-face--back"><strong class="flip-val flip-val--word">Jan</strong></span>
+            </span>
+          </button>
+
+          <button type="button" class="flip-slot" data-label="Year" aria-pressed="false"
+            aria-label="Tap to reveal year">
+            <span class="flip-slot__label">YEAR</span>
+            <span class="flip-slot__3d">
+              <span class="flip-face flip-face--front"><span class="foil-patch">Tap</span></span>
+              <span class="flip-face flip-face--back"><strong class="flip-val">2028</strong></span>
+            </span>
+          </button>
+        </div>
+
+        <p class="flip-instruction" id="flip-instruction">Tap all three golden seals to unveil the wedding date</p>
+
+        <!-- Revealed ONLY after all 3 cards are flipped (so NO spoiler!) -->
+        <div class="revealed-suite" id="revealed-full" aria-live="polite">
+          <p class="revealed-full-date">Tuesday, 18 January 2028 &bull; Insha&rsquo;Allah</p>
+
+          <div class="countdown" id="countdown" aria-label="Countdown to the wedding">
+            <div class="cd-box"><strong id="cd-days">00</strong><span>Days</span></div>
+            <div class="cd-box"><strong id="cd-hours">00</strong><span>Hrs</span></div>
+            <div class="cd-box"><strong id="cd-mins">00</strong><span>Mins</span></div>
+            <div class="cd-box"><strong id="cd-secs">00</strong><span>Secs</span></div>
+          </div>
+
+          <button type="button" class="calendar-btn" id="add-calendar-btn">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <use href="#icon-cal" />
+            </svg>
+            <span>Save to Calendar</span>
+          </button>
+        </div>
+      </div>
+      <canvas id="sparkle-canvas" aria-hidden="true"></canvas>
+    </section>
+
+    <!-- Symmetrical Mughal Arch Seam: Ivory -> Emerald -->
+    <div class="arch-seam arch-seam--bg-ivory" aria-hidden="true">
+      <svg viewBox="0 0 360 44" preserveAspectRatio="none">
+        <path d="M0,44 L0,30 Q110,28 148,18 Q168,8 180,0 Q192,8 212,18 Q250,28 360,30 L360,44 Z" fill="#064B3B" />
+        <path d="M0,30 Q110,28 148,18 Q168,8 180,0 Q192,8 212,18 Q250,28 360,30" fill="none" stroke="#D4AF62"
+          stroke-width="2" vector-effect="non-scaling-stroke" />
+      </svg>
+    </div>
+
+    <!-- 03 · THE BRIDE & GROOM (EMERALD — BRIGHT CRISP IVORY & GOLD INK!) -->
+    <section id="panel-couple" class="band band--emerald" aria-label="The Bride and Groom">
+      <div class="jali-overlay" data-parallax-speed="0.06" aria-hidden="true"></div>
+
+      <div class="band-inner reveal">
+        <p class="couple-eyebrow">The</p>
+        <h2 class="title-italic title-italic--light">Bride &amp; Groom</h2>
+        <svg class="swirl" viewBox="0 0 220 20" aria-hidden="true">
+          <use href="#swirl-light" />
+        </svg>
+
+        <div class="couple-pair">
+          <figure class="couple-card">
+            <div class="couple-card__arch" data-tilt>
+              <img src="asset/images/groom-ayaan.jpg" alt="Groom Ayaan" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="name-plaque">
+              <h3>Ayaan</h3>
+              <p>S/o Mr. Rashid Ahmed<br />&amp; Mrs. Farida Ahmed</p>
+            </figcaption>
+          </figure>
+
+          <figure class="couple-card">
+            <div class="couple-card__arch" data-tilt>
+              <img src="asset/images/bride-zara.jpg" alt="Bride Zara" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="name-plaque">
+              <h3>Zara</h3>
+              <p>D/o Mr. Imran Ali<br />&amp; Mrs. Saba Imran</p>
+            </figcaption>
+          </figure>
+        </div>
+
+        <p class="couple-quote">Request the honour of your gracious presence<br />and heartfelt duas as two hearts unite
+          in faith.</p>
+      </div>
+    </section>
+
+    <!-- Symmetrical Mughal Arch Seam: Emerald -> Ivory -->
+    <div class="arch-seam arch-seam--bg-emerald" aria-hidden="true">
+      <svg viewBox="0 0 360 44" preserveAspectRatio="none">
+        <path d="M0,44 L0,30 Q110,28 148,18 Q168,8 180,0 Q192,8 212,18 Q250,28 360,30 L360,44 Z" fill="#F5F0E6" />
+        <path d="M0,30 Q110,28 148,18 Q168,8 180,0 Q192,8 212,18 Q250,28 360,30" fill="none" stroke="#C69D45"
+          stroke-width="2" vector-effect="non-scaling-stroke" />
+      </svg>
+    </div>
+
+    <!-- 04 · OUR WEDDING CELEBRATIONS (IVORY — 2x2 ARCH GALLERY) -->
+    <section id="panel-celebrations" class="band band--ivory" aria-label="Our Wedding Celebrations">
+      <div class="floral-edge floral-edge--tl" aria-hidden="true"></div>
+      <div class="floral-edge floral-edge--tr" aria-hidden="true"></div>
+
+      <div class="band-inner reveal">
+        <h2 class="title-italic title-italic--dark">Our Wedding<br />Celebrations</h2>
+        <svg class="swirl" viewBox="0 0 220 20" aria-hidden="true">
+          <use href="#swirl-dark" />
+        </svg>
+        <p class="subtitle-dark subtitle-tight">Your presence and prayers are our greatest blessing.</p>
+
+        <div class="celeb-grid">
+          <a href="#panel-mehndi" class="celeb-tile">
+            <div class="celeb-tile__arch">
+              <img src="asset/images/mehndi-celebration.jpg" alt="Mehndi" loading="lazy" decoding="async" />
+            </div>
+            <span class="celeb-tile__label">Mehndi</span>
+          </a>
+
+          <a href="#panel-haldi" class="celeb-tile">
+            <div class="celeb-tile__arch">
+              <img src="asset/images/haldi-celebration.jpg" alt="Haldi" loading="lazy" decoding="async" />
+            </div>
+            <span class="celeb-tile__label">Haldi</span>
+          </a>
+
+          <a href="#panel-nikah" class="celeb-tile">
+            <div class="celeb-tile__arch">
+              <img src="asset/images/nikah-celebration.jpg" alt="Nikah" loading="lazy" decoding="async" />
+            </div>
+            <span class="celeb-tile__label">Nikah</span>
+          </a>
+
+          <a href="#panel-walima" class="celeb-tile">
+            <div class="celeb-tile__arch">
+              <img src="asset/images/walima-celebration.jpg" alt="Walima" loading="lazy" decoding="async" />
+            </div>
+            <span class="celeb-tile__label">Walima</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Symmetrical Mughal Arch Seam: Ivory -> Emerald -->
+    <div class="arch-seam arch-seam--bg-ivory" aria-hidden="true">
+      <svg viewBox="0 0 360 44" preserveAspectRatio="none">
+        <path d="M0,44 L0,30 Q110,28 148,18 Q168,8 180,0 Q192,8 212,18 Q250,28 360,30 L360,44 Z" fill="#064B3B" />
+        <path d="M0,30 Q110,28 148,18 Q168,8 180,0 Q192,8 212,18 Q250,28 360,30" fill="none" stroke="#D4AF62"
+          stroke-width="2" vector-effect="non-scaling-stroke" />
+      </svg>
+    </div>
+
+    <!-- 05 · MEHNDI (EMERALD) -->
+    <section id="panel-mehndi" class="band band--emerald" aria-label="Mehndi Event">
+      <div class="jali-overlay" data-parallax-speed="-0.06" aria-hidden="true"></div>
+
+      <div class="band-inner reveal">
+        <div class="event-hero-arch">
+          <img src="asset/images/mehndi-celebration.jpg" alt="Mehndi" loading="lazy" decoding="async" />
+        </div>
+        <div class="event-ribbon">
+          <h2>Mehndi</h2>
+        </div>
+        <p class="event-invite-line event-invite-line--light">An evening of henna, sweet melodies &amp; warm blessings.
+        </p>
+        <ul class="event-meta event-meta--light">
+          <li><svg viewBox="0 0 24 24">
+              <use href="#icon-cal" />
+            </svg><span>16 Jan 2028</span></li>
+          <li><svg viewBox="0 0 24 24">
+              <use href="#icon-clock" />
+            </svg><span>5:00 PM</span></li>
+          <li><svg viewBox="0 0 24 24">
+              <use href="#icon-pin" />
+            </svg><span>The Garden Hall, Nungambakkam,<br />Chennai &ndash; 600034</span></li>
+        </ul>
+        <a class="map-pill" href="https://maps.google.com/?q=Nungambakkam+Chennai" target="_blank"
+          rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24">
+            <use href="#icon-pin" />
+          </svg>
+          <span>View on Maps</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Symmetrical Mughal Arch Seam: Emerald -> Ivory -->
+    <div class="arch-seam arch-seam--bg-emerald" aria-hidden="true">
+      <svg viewBox="0 0 360 44" preserveAspectRatio="none">
+        <path d="M0,44 L0,30 Q110,28 148,18 Q168,8 180,0 Q192,8 212,18 Q250,28 360,30 L360,44 Z" fill="#F5F0E6" />
+        <path d="M0,30 Q110,28 148,18 Q168,8 180,0 Q192,8 212,18 Q250,28 360,30" fill="none" stroke="#C69D45"
+          stroke-width="2" vector-effect="non-scaling-stroke" />
+      </svg>
+    </div>
+
+    <!-- 06 · HALDI (IVORY — DEDICATED SECTION WITH PLACE & MAP LINK!) -->
+    <section id="panel-haldi" class="band band--ivory" aria-label="Haldi Event">
+      <div class="floral-edge floral-edge--tl" aria-hidden="true"></div>
+      <div class="floral-edge floral-edge--tr" aria-hidden="true"></div>
+
+      <div class="band-inner reveal">
+        <svg class="crest-sm" viewBox="-20 -20 40 40" aria-hidden="true">
+          <use href="#icon-crescent-dark" />
+        </svg>
+        <h2 class="title-italic title-italic--dark">Haldi</h2>
+        <svg class="swirl" viewBox="0 0 220 20" aria-hidden="true">
+          <use href="#swirl-dark" />
+        </svg>
+        <p class="event-invite-line event-invite-line--dark">Join us in a sunlit morning of joy, laughter &amp;
+          heartfelt prayers.</p>
+
+        <ul class="event-meta event-meta--dark">
+          <li><svg viewBox="0 0 24 24">
+              <use href="#icon-cal" />
+            </svg><span>17 Jan 2028</span></li>
+          <li><svg viewBox="0 0 24 24">
+              <use href="#icon-clock" />
+            </svg><span>10:30 AM</span></li>
+          <li><svg viewBox="0 0 24 24">
+              <use href="#icon-pin" />
+            </svg><span>The Courtyard Lawn, Alwarpet,<br />Chennai &ndash; 600018</span></li>
+        </ul>
+
+        <a class="map-pill" href="https://maps.google.com/?q=Alwarpet+Chennai" target="_blank"
+          rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24">
+            <use href="#icon-pin" />
+          </svg>
+          <span>View on Maps</span>
+        </a>
+
+        <div class="event-banner-img">
+          <img src="asset/images/haldi-celebration.jpg" alt="Haldi Courtyard" loading="lazy" decoding="async" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Symmetrical Mughal Arch Seam: Ivory -> Emerald -->
+    <div class="arch-seam arch-seam--bg-ivory" aria-hidden="true">
+      <svg viewBox="0 0 360 44" preserveAspectRatio="none">
+        <path d="M0,44 L0,30 Q110,28 148,18 Q168,8 180,0 Q192,8 212,18 Q250,28 360,30 L360,44 Z" fill="#064B3B" />
+        <path d="M0,30 Q110,28 148,18 Q168,8 180,0 Q192,8 212,18 Q250,28 360,30" fill="none" stroke="#D4AF62"
+          stroke-width="2" vector-effect="non-scaling-stroke" />
+      </svg>
+    </div>
+
+    <!-- 07 · NIKAH (EMERALD — WITH PLACE & MAP LINK!) -->
+    <section id="panel-nikah" class="band band--emerald" aria-label="Nikah Event">
+      <div class="jali-overlay" data-parallax-speed="0.06" aria-hidden="true"></div>
+
+      <div class="band-inner reveal">
+        <svg class="event-crest" viewBox="-32 -28 64 46" aria-hidden="true">
+          <use href="#icon-mosque-light" />
+        </svg>
+        <h2 class="title-italic title-italic--light">Nikah</h2>
+        <svg class="swirl" viewBox="0 0 220 20" aria-hidden="true">
+          <use href="#swirl-light" />
+        </svg>
+        <p class="event-invite-line event-invite-line--light">Witness the sacred covenant as Ayaan &amp; Zara begin
+          forever.</p>
+
+        <ul class="event-meta event-meta--light">
+          <li><svg viewBox="0 0 24 24">
+              <use href="#icon-cal" />
+            </svg><span>18 Jan 2028</span></li>
+          <li><svg viewBox="0 0 24 24">
+              <use href="#icon-clock" />
+            </svg><span>11:00 AM</span></li>
+          <li><svg viewBox="0 0 24 24">
+              <use href="#icon-pin" />
+            </svg><span>Jama Masjid, Anna Salai,<br />Chennai &ndash; 600002</span></li>
+        </ul>
+
+        <a class="map-pill" href="https://maps.google.com/?q=Jama+Masjid+Anna+Salai+Chennai" target="_blank"
+          rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24">
+            <use href="#icon-pin" />
+          </svg>
+          <span>View on Maps</span>
+        </a>
+
+        <div class="event-banner-img">
+          <img src="asset/images/nikah-celebration.jpg" alt="Nikah Pavilion" loading="lazy" decoding="async" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Symmetrical Mughal Arch Seam: Emerald -> Ivory -->
+    <div class="arch-seam arch-seam--bg-emerald" aria-hidden="true">
+      <svg viewBox="0 0 360 44" preserveAspectRatio="none">
+        <path d="M0,44 L0,30 Q110,28 148,18 Q168,8 180,0 Q192,8 212,18 Q250,28 360,30 L360,44 Z" fill="#F5F0E6" />
+        <path d="M0,30 Q110,28 148,18 Q168,8 180,0 Q192,8 212,18 Q250,28 360,30" fill="none" stroke="#C69D45"
+          stroke-width="2" vector-effect="non-scaling-stroke" />
+      </svg>
+    </div>
+
+    <!-- 08 · WALIMA (IVORY — WITH PLACE & MAP LINK!) -->
+    <section id="panel-walima" class="band band--ivory" aria-label="Walima Event">
+      <div class="floral-edge floral-edge--tl" aria-hidden="true"></div>
+      <div class="floral-edge floral-edge--tr" aria-hidden="true"></div>
+
+      <div class="band-inner reveal">
+        <svg class="event-crest" viewBox="-32 -22 64 42" aria-hidden="true">
+          <use href="#icon-cloche-dark" />
+        </svg>
+        <h2 class="title-italic title-italic--dark">Walima</h2>
+        <svg class="swirl" viewBox="0 0 220 20" aria-hidden="true">
+          <use href="#swirl-dark" />
+        </svg>
+        <p class="event-invite-line event-invite-line--dark">Please honour us with your presence at the wedding feast.
+        </p>
+
+        <ul class="event-meta event-meta--dark">
+          <li><svg viewBox="0 0 24 24">
+              <use href="#icon-cal" />
+            </svg><span>18 Jan 2028</span></li>
+          <li><svg viewBox="0 0 24 24">
+              <use href="#icon-clock" />
+            </svg><span>7:00 PM</span></li>
+          <li><svg viewBox="0 0 24 24">
+              <use href="#icon-pin" />
+            </svg><span>The Grand Palace, Mount Road,<br />Chennai &ndash; 600006</span></li>
+        </ul>
+
+        <a class="map-pill" href="https://maps.google.com/?q=Mount+Road+Chennai" target="_blank"
+          rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24">
+            <use href="#icon-pin" />
+          </svg>
+          <span>View on Maps</span>
+        </a>
+
+        <div class="event-banner-img">
+          <img src="asset/images/walima-celebration.jpg" alt="Walima Banquet" loading="lazy" decoding="async" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Symmetrical Mughal Arch Seam: Ivory -> Midnight Night Sky -->
+    <div class="arch-seam arch-seam--bg-ivory" aria-hidden="true">
+      <svg viewBox="0 0 360 44" preserveAspectRatio="none">
+        <path d="M0,44 L0,30 Q110,28 148,18 Q168,8 180,0 Q192,8 212,18 Q250,28 360,30 L360,44 Z" fill="#01241D" />
+        <path d="M0,30 Q110,28 148,18 Q168,8 180,0 Q192,8 212,18 Q250,28 360,30" fill="none" stroke="#D4AF62"
+          stroke-width="2" vector-effect="non-scaling-stroke" />
+      </svg>
+    </div>
+
+    <!-- 08 · NIGHT TAJ MAHAL FINALE -->
+    <footer id="panel-finale" class="panel-finale" aria-label="Grand Finale">
+      <div class="finale-bg" data-parallax-speed="0.08" aria-hidden="true">
+        <img src="asset/images/taj-night-finale.jpg" alt="" loading="lazy" decoding="async" />
+        <div class="finale-scrim"></div>
+      </div>
+
+      <canvas id="finale-canvas" aria-hidden="true"></canvas>
+
+      <div class="finale-top reveal">
+        <p class="finale-blessing">Your presence and duas will make<br />our celebration truly complete.</p>
+        <h2 class="finale-title">Ayaan &amp; Zara</h2>
+        <p class="finale-date">18 &bull; 01 &bull; 2028</p>
+        <svg class="swirl" viewBox="0 0 220 20" aria-hidden="true">
+          <use href="#swirl-light" />
+        </svg>
+
+        <!-- Minimal Interactive RSVP / Blessing Response -->
+        <div class="rsvp-box" id="rsvp-box">
+          <p class="rsvp-prompt">Will you grace us with your presence?</p>
+          <div class="rsvp-actions">
+            <button type="button" class="rsvp-btn rsvp-btn--yes"
+              data-rsvp="Joyfully Attending — See you on 18 Jan 2028!">With Joy, Attending</button>
+            <button type="button" class="rsvp-btn rsvp-btn--dua"
+              data-rsvp="JazakAllah Khair for your warm duas!">Sending Duas</button>
+          </div>
+          <p class="rsvp-reply" id="rsvp-reply" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <div class="finale-bottom reveal">
+        <p class="finale-made">Made with Love by</p>
+        <a class="vizha-cta" href="https://www.instagram.com/vizha_creations/" target="_blank" rel="noopener noreferrer"
+          aria-label="Follow Vizha Creations on Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <use href="#icon-insta" />
+          </svg>
+          <span class="vizha-cta__name">Vizha Creations</span>
+          <span class="vizha-cta__handle">@vizha_creations</span>
+        </a>
+        <svg class="finale-heart-rule" viewBox="0 0 120 16" aria-hidden="true">
+          <line x1="0" y1="8" x2="48" y2="8" stroke="#E8C978" stroke-width="1.2" />
+          <path
+            d="M60,13 C60,13 53,8.5 53,5 C53,3 54.6,1.6 56.5,1.6 C58,1.6 59.3,2.5 60,3.8 C60.7,2.5 62,1.6 63.5,1.6 C65.4,1.6 67,3 67,5 C67,8.5 60,13 60,13 Z"
+            fill="#E8C978" />
+          <line x1="72" y1="8" x2="120" y2="8" stroke="#E8C978" stroke-width="1.2" />
+        </svg>
+      </div>
+    </footer>
+
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Date Revealed!</div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
